@@ -33,7 +33,7 @@
   },
   "homepage": "https://github.com/kaxi1993/canvas-to-image#readme",
   "devDependencies": {
-    "pre-commit": "^1.2.2",
+    "pre-commit": "^2.0.0",
     "uglify-js": "^3.17.4"
   }
 }
